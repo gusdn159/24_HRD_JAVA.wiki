@@ -9,3 +9,4 @@ https://www.eclipse.org/downloads/
 * 5.[스캐너 입력예제](https://github.com/gusdn159/24_HRD_JAVA/blob/main/VarTest4.java)
 * 6.[코딩테스트 나이계산](https://github.com/gusdn159/24_HRD_JAVA/blob/main/VarTest5.java)
 * 7.[계산기](https://github.com/gusdn159/24_HRD_JAVA/blob/main/VarTest6.java)
+## 자바02
