@@ -12,3 +12,4 @@ https://www.eclipse.org/downloads/
 ## 자바02
 * 1.[조건문예제1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/IfExam.java)  [조건문예제2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/IfExam.java)  [조건문예제3](https://github.com/gusdn159/24_HRD_JAVA/blob/main/IfExam3.java)
 * 2.[for예제1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/ForExam1.java) [for예제2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/ForExam2.java)
+* 3.[while예제1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/WhileExam1.java) [while예제2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/WhileExam2.java) [while예제3](https://github.com/gusdn159/24_HRD_JAVA/blob/main/WhileExam3.java)(https://github.com/gusdn159/24_HRD_JAVA/blob/main/WhileExam2.java)
