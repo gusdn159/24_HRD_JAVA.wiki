@@ -11,3 +11,4 @@ https://www.eclipse.org/downloads/
 * 7.[계산기](https://github.com/gusdn159/24_HRD_JAVA/blob/main/VarTest6.java)
 ## 자바02
 * 1.[조건문예제1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/IfExam.java)  [조건문예제2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/IfExam.java)  [조건문예제3](https://github.com/gusdn159/24_HRD_JAVA/blob/main/IfExam3.java)
+* 2.[for예제1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/ForExam1.java) [for예제2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/ForExam2.java)
