@@ -14,4 +14,6 @@ https://www.eclipse.org/downloads/
 * 2.[for예제1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/ForExam1.java) [for예제2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/ForExam2.java)
 * 3.[while예제1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/WhileExam1.java) [while예제2]
 (https://github.com/gusdn159/24_HRD_JAVA/blob/main/WhileExam2.java) [while예제3](https://github.com/gusdn159/24_HRD_JAVA/blob/main/WhileExam3.java)
-* 4.[dowhile](https://github.com/gusdn159/24_HRD_JAVA/blob/main/DoWhileExam4.java) [continue](https://github.com/gusdn159/24_HRD_JAVA/blob/main/ContinueExam1.java)
+* 4.[dowhile](https://github.com/gusdn159/24_HRD_JAVA/blob/main/DoWhileExam4.java) [continue](https://github.com/gusdn159/24_HRD_JAVA/blob/main/ContinueExam1.java) [random](https://github.com/gusdn159/24_HRD_JAVA/blob/main/RandomExam.java)
+* 5.[가위바위보](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Game1.java) [삼육구](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Game2.java)
+* 6.
