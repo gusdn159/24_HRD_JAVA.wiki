@@ -16,3 +16,12 @@ https://www.eclipse.org/downloads/
 * 4.[dowhile](https://github.com/gusdn159/24_HRD_JAVA/blob/main/DoWhileExam4.java) [continue](https://github.com/gusdn159/24_HRD_JAVA/blob/main/ContinueExam1.java) [random](https://github.com/gusdn159/24_HRD_JAVA/blob/main/RandomExam.java)
 * 5.[가위바위보](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Game1.java) [삼육구](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Game2.java)
 * 6.[배열](https://github.com/gusdn159/24_HRD_JAVA/blob/main/RefType.java)
+## 자바03
+* 1.[ACBVLE1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/ACBVLExample1.java) [2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/ACBVLExample2.java) [3](https://github.com/gusdn159/24_HRD_JAVA/blob/main/ACBVLExample3.java)
+* 2.[컬큘1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Calculator.java) [컬큘2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/CalculatorTest.java)
+* 3.[카1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Car.java) [카2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/CarExam.java)
+* 4.[테스트1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/CodingTest1.java)
+* 5.[잡1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/JobApp.java) [점수표](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Jumsubunsuk.java)
+* 6.[멤버1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Member.java) [멤버2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/MemberService.java) [멤버3](https://github.com/gusdn159/24_HRD_JAVA/blob/main/MemberTest.java)
+* 7.[사람](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Person.java)
+* 8.[위크1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Week.java) [위크2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/WeekExample.java)
