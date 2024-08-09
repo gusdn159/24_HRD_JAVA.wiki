@@ -1,5 +1,5 @@
 # 객체지향프로그래밍 기초
-## 자바01
+## 자바day01
 * 1.자바 환경설정
 https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows
 https://www.eclipse.org/downloads/
@@ -9,14 +9,14 @@ https://www.eclipse.org/downloads/
 * 5.[스캐너 입력예제](https://github.com/gusdn159/24_HRD_JAVA/blob/main/VarTest4.java)
 * 6.[코딩테스트 나이계산](https://github.com/gusdn159/24_HRD_JAVA/blob/main/VarTest5.java)
 * 7.[계산기](https://github.com/gusdn159/24_HRD_JAVA/blob/main/VarTest6.java)
-## 자바02
+## 자바day02
 * 1.[조건문예제1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/IfExam.java) [조건문예제2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/IfExam.java)  [조건문예제3](https://github.com/gusdn159/24_HRD_JAVA/blob/main/IfExam3.java)
 * 2.[for예제1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/ForExam1.java) [for예제2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/ForExam2.java)
 * 3.[while예제1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/WhileExam1.java) [while예제2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/WhileExam2.java) [while예제3](https://github.com/gusdn159/24_HRD_JAVA/blob/main/WhileExam3.java)
 * 4.[dowhile](https://github.com/gusdn159/24_HRD_JAVA/blob/main/DoWhileExam4.java) [continue](https://github.com/gusdn159/24_HRD_JAVA/blob/main/ContinueExam1.java) [random](https://github.com/gusdn159/24_HRD_JAVA/blob/main/RandomExam.java)
 * 5.[가위바위보](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Game1.java) [삼육구](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Game2.java)
 * 6.[배열](https://github.com/gusdn159/24_HRD_JAVA/blob/main/RefType.java)
-## 자바03
+## 자바day03
 * 1.[ACBVLE1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/ACBVLExample1.java) [2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/ACBVLExample2.java) [3](https://github.com/gusdn159/24_HRD_JAVA/blob/main/ACBVLExample3.java)
 * 2.[컬큘1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Calculator.java) [컬큘2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/CalculatorTest.java)
 * 3.[카1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Car.java) [카2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/CarExam.java)
@@ -25,7 +25,7 @@ https://www.eclipse.org/downloads/
 * 6.[멤버1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Member.java) [멤버2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/MemberService.java) [멤버3](https://github.com/gusdn159/24_HRD_JAVA/blob/main/MemberTest.java)
 * 7.[사람](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Person.java)
 * 8.[위크1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Week.java) [위크2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/WeekExample.java)
-## 자바04
+## 자바day04
 * 1.[은닉화1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Account.java) [은닉화뱅크2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/BankApplication.java)
 * 2.[차1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/CarExample.java) [차2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Tire.java) 
 [차3](https://github.com/gusdn159/24_HRD_JAVA/blob/main/HankookTire.java) [차4](https://github.com/gusdn159/24_HRD_JAVA/blob/main/KumhoTire.java)
