@@ -25,3 +25,11 @@ https://www.eclipse.org/downloads/
 * 6.[멤버1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Member.java) [멤버2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/MemberService.java) [멤버3](https://github.com/gusdn159/24_HRD_JAVA/blob/main/MemberTest.java)
 * 7.[사람](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Person.java)
 * 8.[위크1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Week.java) [위크2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/WeekExample.java)
+## 자바04
+* 1.[은닉화1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Account.java) [은닉화뱅크2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/BankApplication.java)
+* 2.[차1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/CarExample.java) [차2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Tire.java) 
+[차3](https://github.com/gusdn159/24_HRD_JAVA/blob/main/HankookTire.java) [차4](https://github.com/gusdn159/24_HRD_JAVA/blob/main/KumhoTire.java)
+* 3.[폰1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Phone.java) [폰2상속](https://github.com/gusdn159/24_HRD_JAVA/blob/main/SmartPhone.java) [폰3메인](https://github.com/gusdn159/24_HRD_JAVA/blob/main/SmartPhoneExample.java)
+* 4.[메인객체](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Main.java)
+* 5.[잡1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/JobApp.java) [잡 객체](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Person.java)
+* 6.[게임](https://github.com/gusdn159/24_HRD_JAVA/blob/main/GameCharactorTest.java)
