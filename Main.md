@@ -34,8 +34,8 @@ https://www.eclipse.org/downloads/
 * 5.[잡1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/JobApp.java) [잡 객체](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Person.java)
 * 6.[게임](https://github.com/gusdn159/24_HRD_JAVA/blob/main/GameCharactorTest.java)
 ## 자바day05
-* 1.[1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/AnimalTest.java) 
-* [2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/ButtonExample.java)
+* [animal](https://github.com/gusdn159/24_HRD_JAVA/blob/main/AnimalTest.java) 
+* [button](https://github.com/gusdn159/24_HRD_JAVA/blob/main/ButtonExample.java)
 * [daoexam](https://github.com/gusdn159/24_HRD_JAVA/blob/main/DaoExample.java)
 * [drivertest](https://github.com/gusdn159/24_HRD_JAVA/blob/main/DriverTest.java)
 * [Main](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Main.java) 
