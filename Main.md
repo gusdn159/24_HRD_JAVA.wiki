@@ -33,3 +33,13 @@ https://www.eclipse.org/downloads/
 * 4.[메인객체](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Main.java)
 * 5.[잡1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/JobApp.java) [잡 객체](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Person.java)
 * 6.[게임](https://github.com/gusdn159/24_HRD_JAVA/blob/main/GameCharactorTest.java)
+## 자바day05
+* 1.[1](https://github.com/gusdn159/24_HRD_JAVA/blob/main/AnimalTest.java) [2](https://github.com/gusdn159/24_HRD_JAVA/blob/main/ButtonExample.java)
+[daoexam](https://github.com/gusdn159/24_HRD_JAVA/blob/main/DaoExample.java) [drivertest](https://github.com/gusdn159/24_HRD_JAVA/blob/main/DriverTest.java)
+[Main](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Main.java) [person](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Person.java)
+[printable](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Printable.java) [printtext](https://github.com/gusdn159/24_HRD_JAVA/blob/main/PrintText.java)
+[schoolapp](https://github.com/gusdn159/24_HRD_JAVA/blob/main/SchoolApp.java)
+[staff](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Staff.java)
+[student](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Student.java)
+[swing](https://github.com/gusdn159/24_HRD_JAVA/blob/main/SwingTest.java)
+[teacher](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Teacher.java)
