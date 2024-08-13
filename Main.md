@@ -49,3 +49,4 @@ https://www.eclipse.org/downloads/
 * [student](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Student.java)
 * [swing](https://github.com/gusdn159/24_HRD_JAVA/blob/main/SwingTest.java)
 * [teacher](https://github.com/gusdn159/24_HRD_JAVA/blob/main/Teacher.java)
+## 자바day06
